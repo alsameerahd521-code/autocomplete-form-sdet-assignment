@@ -1,0 +1,15 @@
+{
+  "name": "autocomplete-form-sdet-assignment",
+  "version": "1.0.0",
+  "description": "Playwright (TypeScript) UI and API automation for the Autocomplete Form SDET practical assignment",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.0"
+  }
+}
